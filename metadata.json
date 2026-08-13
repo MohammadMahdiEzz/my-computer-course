@@ -1,0 +1,6 @@
+{
+  "name": "Ali Computer Mastery Roadmap",
+  "description": "Gamified Duolingo-style interactive single-page computer science mastery platform with interactive path, quizzes, projects, and bilingual progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
